@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  margin: 0 auto;
+  text-align: center;
+  margin-top: 1rem;
+  width: 250px;
+  border: 2px solid black;
+}
+
+.list-space {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+h1 {
+  margin-bottom: 0.5rem;
+  color: blueviolet;
+}
+
+form {
+  margin-bottom: 0.5rem;
+}
+
+ul {
+  margin: 1rem;
+}
